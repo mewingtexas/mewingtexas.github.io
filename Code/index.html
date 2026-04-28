@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio site for Dellen Welcome, an Information Technology student at the University of Cincinnati focused on cybersecurity and homelab projects.">
+  <meta name="author" content="Dellen Welcome">
+  <title>Dellen Welcome | Portfolio</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="../Images/favicon.png">
+
+  <!-- External stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ===========================
+       HEADER & NAV
+       =========================== -->
+  <header>
+    <div class="header-inner">
+      <div class="logo">Dellen <span>Welcome</span></div>
+      <button class="hamburger" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="about.html#resume">Resume</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===========================
+       MAIN CONTENT
+       =========================== -->
+  <main>
+
+    <!-- ===========================
+         HERO SECTION
+         =========================== -->
+    <section id="home">
+      <h1>Dellen Welcome</h1>
+      <p class="tagline">Information Security Student and Aspiring Professional</p>
+      <div class="btn-group">
+        <a href="files/Dellen_Welcome_InfoSec.pdf" class="btn btn-primary" target="_blank" rel="noopener noreferrer">View Resume</a>
+        <a href="https://github.com/mewingtexas" class="btn btn-outline" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </section>
+
+    <!-- ===========================
+         ABOUT PREVIEW
+         =========================== -->
+    <section id="about">
+      <div class="container">
+        
+        <div class="about-photo">
+          <img src="../Images/profile.JPG" alt="Portrait of Dellen Welcome" onerror="this.style.display='none';this.parentNode.textContent='Profile Photo';">
+        </div>
+        <div class="about-text">
+          <p class="section-label">About Me</p>
+          <h2>Hello, I'm Dellen</h2>
+          <p>
+            I'm an Information Technology student at the University of Cincinnati with a passion
+            for cybersecurity, homelab configuration, and finding solutions that work. My background
+            spans network administration, system hardening, and secure implementation.
+          </p>
+          <p>
+            I'm actively pursuing a career in information security, with hands on experience in
+            virtualized systems via Proxmox, secure network configuration, and technical
+            troubleshooting. I enjoy solving real problems, whether that's locking down a network
+            or scripting my way out of repetitive tasks.
+          </p>
+          <a href="about.html" class="btn btn-primary mt-half">More About Me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===========================
+         SKILLS STRIP
+         =========================== -->
+    <section id="skills">
+      <div class="skills-inner">
+        <div class="skill-category">
+          <h3>Networking</h3>
+          <p>Unifi &nbsp;|&nbsp; Cisco Packet Tracer</p>
+        </div>
+        <div class="skill-category">
+          <h3>Security</h3>
+          <p>Secure Network Configuration &nbsp;|&nbsp; System Hardening &nbsp;|&nbsp; Permissions</p>
+        </div>
+        <div class="skill-category">
+          <h3>Automation</h3>
+          <p>AI &nbsp;|&nbsp; Bash &nbsp;|&nbsp; Python</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===========================
+       FOOTER
+       =========================== -->
+  <footer>
+    <div class="footer-inner">
+      <p class="footer-copy">&copy; 2026 Dellen Welcome</p>
+      <div class="footer-links">
+        <a href="https://github.com/mewingtexas" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/dellen-welcome/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:Dellenwelc05@outlook.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- External js link -->
+  <script src="js/nav.js"></script>
+</body>
+</html>
